@@ -93,16 +93,21 @@ test('stdio server completes NDJSON MCP handshake and tools/call', async () => {
   send({ jsonrpc: '2.0', id: 3, method: 'tools/call', params: { name: 'list_chinese_llms', arguments: { tier: 'all' } } });
   send({ jsonrpc: '2.0', id: 4, method: 'tools/call', params: { name: 'estimate_coding_agent_cost', arguments: { turns_per_day: 60 } } });
   send({ jsonrpc: '2.0', id: 5, method: 'tools/call', params: { name: 'generate_coding_agent_config', arguments: { tool: 'codex', provider: 'zichuan' } } });
+  send({ jsonrpc: '2.0', id: 6, method: 'resources/list' });
+  send({ jsonrpc: '2.0', id: 7, method: 'prompts/list' });
   child.stdin.end();
 
   await new Promise((resolve) => child.on('close', resolve));
 
-  assert.equal(lines.length, 5);
+  assert.equal(lines.length, 7);
   assert.equal(lines[0].result.protocolVersion, '2025-03-26');
   assert.equal(lines[1].result.tools.length, 5);
+  assert.ok(lines[1].result.tools.every((t) => t.title && t.annotations && t.annotations.readOnlyHint === true && t.annotations.destructiveHint === false));
   assert.equal(JSON.parse(lines[2].result.content[0].text).count, 16);
   assert.ok(JSON.parse(lines[3].result.content[0].text).monthly_cost_usd.savings_vs_uncached_pct > 50);
   assert.ok(JSON.parse(lines[4].result.content[0].text).config.includes('wire_api = "responses"'));
+  assert.deepEqual(lines[5].result.resources, []);
+  assert.deepEqual(lines[6].result.prompts, []);
 });
 
 test('stdio server supports Content-Length framed MCP handshake (2024-11-05)', async () => {

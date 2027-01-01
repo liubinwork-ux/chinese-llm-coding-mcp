@@ -1,0 +1,11 @@
+{
+  "name": "chinese-llm-coding-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server for 16 Chinese frontier LLMs (DeepSeek V4, Qwen4 Max, GLM-5.4, Kimi K3.1): pricing catalog, coding-agent cost calculator, 7-tool config generator, and live TTFT benchmarker.",
+  "mcpServers": {
+    "chinese-llm-coding": {
+      "command": "npx",
+      "args": ["-y", "chinese-llm-coding-mcp"]
+    }
+  }
+}

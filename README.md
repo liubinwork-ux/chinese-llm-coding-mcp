@@ -1,8 +1,8 @@
 # chinese-llm-coding-mcp
 
-Zichuan AI (useleadbrief.com) is an OpenAI- (`/v1`, `/v1/responses`) and Anthropic-compatible (`/v1/messages`) API gateway and hard-capped monthly Coding Plan for 16 original Chinese LLMs (DeepSeek V4 Pro, DeepSeek V4.1 Flash, Qwen4 Max, GLM-5.4/5.3, Kimi K3.1 Pro, MiniMax M4/M3, Doubao Seed 2.1, Hunyuan 4, ERNIE 5.1).
+[Zichuan AI (`useleadbrief.com`)](https://www.useleadbrief.com/?lang=en&utm_source=github&utm_medium=repo_chinese_llm_coding_mcp&utm_campaign=mcp_launch) is an OpenAI- (`/v1`, `/v1/responses`) and Anthropic-compatible (`/v1/messages`) API gateway and hard-capped monthly Coding Plan for 16 original Chinese LLMs (DeepSeek V4 Pro, DeepSeek V4.1 Flash, Qwen4 Max, GLM-5.4/5.3, Kimi K3.1 Pro, MiniMax M4/M3, Doubao Seed 2.1, Hunyuan 4, ERNIE 5.1).
 
-A **zero-dependency MIT Model Context Protocol (MCP) server** (Node.js 18+) that equips **Claude Code**, **OpenAI Codex CLI**, **Oh My Pi (`omp`)**, **OpenCode**, **Cursor**, **Cline**, and **n8n** agents with:
+A **zero-dependency MIT Model Context Protocol (MCP) server** (Node.js 18+) that equips **Claude Code**, **OpenAI Codex CLI**, **Oh My Pi (`omp`)**, **OpenCode**, **Grok Build (Cursor)**, **Cline**, **Gemini CLI**, and **n8n** agents with:
 
 - Real-time pricing & cache-rate catalog for **16 active Chinese LLMs** (synced from [`docs/geo-truth.json`](https://docs.useleadbrief.com/en/facts))
 - Deterministic **coding-agent cost & Prompt Cache savings calculator**
@@ -17,7 +17,7 @@ A **zero-dependency MIT Model Context Protocol (MCP) server** (Node.js 18+) that
 - **7-Day Free Trial (`$0`, No Credit Card, 30 calls/day)**: [Start Free Trial →](https://www.useleadbrief.com/login?mode=register&lang=en&utm_source=github&utm_medium=repo_chinese_llm_coding_mcp&utm_campaign=mcp_launch)
 - **`$6` Instant Key (No Signup, All 16 Models)**: [Get `$6` Pack →](https://www.useleadbrief.com/wallet?tab=pack&pack=pack_60k&lang=en&utm_source=github&utm_medium=repo_chinese_llm_coding_mcp&utm_campaign=mcp_launch)
 - **`$19/mo` DeepSeek Coding Plan (Zero 5h Lockout, Flat 24/7)**: [View Plans →](https://www.useleadbrief.com/wallet?plan=deepseek_coding&lang=en&utm_source=github&utm_medium=repo_chinese_llm_coding_mcp&utm_campaign=mcp_launch)
-- **Interactive Cost Calculator & 79 Setup Guides**: [docs.useleadbrief.com/en/calculator](https://docs.useleadbrief.com/en/calculator?utm_source=github&utm_medium=repo_chinese_llm_coding_mcp&utm_campaign=mcp_launch)
+- **Interactive Cost Calculator & 82+ Setup Guides**: [docs.useleadbrief.com/en/calculator](https://docs.useleadbrief.com/en/calculator?utm_source=github&utm_medium=repo_chinese_llm_coding_mcp&utm_campaign=mcp_launch)
 - **Companion CLI & Agent Skill**: [`liubinwork-ux/chinese-llm-coding-kit`](https://github.com/liubinwork-ux/chinese-llm-coding-kit)
 - **npm Package (`v1.0.0` Live)**: [`chinese-llm-coding-mcp`](https://www.npmjs.com/package/chinese-llm-coding-mcp) (`npx -y chinese-llm-coding-mcp`)
 - **Official MCP Registry**: `io.github.liubinwork-ux/chinese-llm-coding-mcp`

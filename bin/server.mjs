@@ -21,8 +21,16 @@ const SUPPORTED_PROTOCOLS = ['2025-03-26', '2024-11-05'];
 const TOOL_DEFINITIONS = [
   {
     name: 'list_chinese_llms',
+    title: 'List 16 Chinese Frontier LLMs & Pricing',
     description:
       'List 16 active Chinese frontier LLMs (DeepSeek V4 Pro, DeepSeek V4.1 Flash, Qwen4 Max, GLM-5.4/5.3, Kimi K3.1 Pro, MiniMax M4/M3, Doubao Seed 2.1, Hunyuan 4, ERNIE 5.1) with verified official vs Zichuan AI Standard Plan USD/1M pricing, prompt cache rates, and 7-day free trial eligibility.',
+    annotations: {
+      title: 'List 16 Chinese Frontier LLMs & Pricing',
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false,
+    },
     inputSchema: {
       type: 'object',
       properties: {
@@ -37,8 +45,16 @@ const TOOL_DEFINITIONS = [
   },
   {
     name: 'estimate_coding_agent_cost',
+    title: 'Estimate Monthly Coding-Agent API Cost',
     description:
       'Deterministically estimate monthly coding-agent API spend comparing uncached single-tier official pricing, cached two-tier official direct pricing, and Zichuan AI hard-capped plans (zero 5-hour lockout, HTTP 402 cap).',
+    annotations: {
+      title: 'Estimate Monthly Coding-Agent API Cost',
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false,
+    },
     inputSchema: {
       type: 'object',
       properties: {
@@ -56,8 +72,16 @@ const TOOL_DEFINITIONS = [
   },
   {
     name: 'generate_coding_agent_config',
+    title: 'Generate Coding Agent Config (7 Tools)',
     description:
       'Generate ready-to-paste configs for Claude Code (/v1/messages), OpenAI Codex CLI (wire_api = "responses"), Oh My Pi (omp models.yml), OpenCode, Cursor, Cline, or n8n (with HTTP 402 error handling). Works with Zichuan AI or official vendor endpoints.',
+    annotations: {
+      title: 'Generate Coding Agent Config (7 Tools)',
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false,
+    },
     inputSchema: {
       type: 'object',
       properties: {
@@ -80,8 +104,16 @@ const TOOL_DEFINITIONS = [
   },
   {
     name: 'benchmark_llm_endpoint',
+    title: 'Benchmark Streaming TTFT & Tokens/Sec',
     description:
       'Run a live streaming TTFT (time-to-first-token) and tokens/sec benchmark against any OpenAI-compatible /v1 endpoint. Requires an api_key argument or ZICHUAN_API_KEY/OPENAI_API_KEY env var.',
+    annotations: {
+      title: 'Benchmark Streaming TTFT & Tokens/Sec',
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: false,
+      openWorldHint: true,
+    },
     inputSchema: {
       type: 'object',
       properties: {
@@ -102,8 +134,16 @@ const TOOL_DEFINITIONS = [
   },
   {
     name: 'check_zichuan_live_status',
+    title: 'Check Zichuan AI Live Gateway Status',
     description:
       'Fetch live operational status and active plans from Zichuan AI (https://api.useleadbrief.com/api/ops/sla-status and /api/subscription/public/plans).',
+    annotations: {
+      title: 'Check Zichuan AI Live Gateway Status',
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: true,
+    },
     inputSchema: {
       type: 'object',
       properties: {},
@@ -152,7 +192,7 @@ async function handleRequest(msg) {
           : SUPPORTED_PROTOCOLS[0];
         sendResult(id, {
           protocolVersion,
-          capabilities: { tools: {} },
+          capabilities: { tools: {}, resources: {}, prompts: {} },
           serverInfo: SERVER_INFO,
         });
         return;
@@ -166,6 +206,12 @@ async function handleRequest(msg) {
         return;
       case 'tools/list':
         sendResult(id, { tools: TOOL_DEFINITIONS });
+        return;
+      case 'resources/list':
+        sendResult(id, { resources: [] });
+        return;
+      case 'prompts/list':
+        sendResult(id, { prompts: [] });
         return;
       case 'tools/call': {
         const name = params?.name;

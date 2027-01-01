@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chinese-llm-coding": {
+      "command": "npx",
+      "args": ["-y", "chinese-llm-coding-mcp"]
+    }
+  }
+}
