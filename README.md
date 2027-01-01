@@ -112,9 +112,9 @@ docker run -i --rm chinese-llm-coding-mcp
 
 ## Glama Listing
 
-<a href="https://glama.ai/mcp/servers/liubinwork-ux/chinese-llm-coding-mcp">
-  <img width="380" height="200" src="https://glama.ai/mcp/servers/liubinwork-ux/chinese-llm-coding-mcp/card" alt="Chinese LLM Coding Kit MCP server" />
-</a>
+Browse tools, check quality score, and test online using [MCP Inspector](https://glama.ai/mcp/inspector) on our [Glama MCP server listing](https://glama.ai/mcp/servers/liubinwork-ux/chinese-llm-coding-mcp).
+
+[![chinese-llm-coding-mcp MCP server](https://glama.ai/mcp/servers/liubinwork-ux/chinese-llm-coding-mcp/badge)](https://glama.ai/mcp/servers/liubinwork-ux/chinese-llm-coding-mcp)
 
 ## Honest Boundaries
 
