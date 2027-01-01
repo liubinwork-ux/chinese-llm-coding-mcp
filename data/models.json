@@ -1,0 +1,446 @@
+{
+  "last_verified": "2026-12-30",
+  "source": "https://docs.useleadbrief.com/en/models/",
+  "billing_constants": {
+    "quotaPerUsd": 500000,
+    "quotaPerCredit": 73,
+    "usdToCnyDefault": 7
+  },
+  "free_trial": {
+    "days": 7,
+    "daily_requests": 30,
+    "credit_card_required": false,
+    "models": [
+      "deepseek-v4.1-flash",
+      "qwen3.8-flash",
+      "glm-5.3-flash",
+      "minimax-m3"
+    ],
+    "max_context_tokens": 32768,
+    "max_output_tokens": 1024,
+    "max_credits_per_call": 45
+  },
+  "plans": [
+    {
+      "code": "pack_6k",
+      "category": "credit_pack",
+      "name": "$1 Micro-Trial Pack",
+      "priceUsd": 1,
+      "billingUnit": "one-time",
+      "credits": 6000,
+      "fiveHourCap": "None"
+    },
+    {
+      "code": "pack_60k",
+      "category": "credit_pack",
+      "name": "$6 Instant Starter Pack",
+      "priceUsd": 6,
+      "billingUnit": "one-time",
+      "credits": 60000,
+      "fiveHourCap": "None"
+    },
+    {
+      "code": "pack_200k",
+      "category": "credit_pack",
+      "name": "$19 Credit Pack",
+      "priceUsd": 19,
+      "billingUnit": "one-time",
+      "credits": 200000,
+      "fiveHourCap": "None"
+    },
+    {
+      "code": "pack_600k",
+      "category": "credit_pack",
+      "name": "$51 Credit Pack",
+      "priceUsd": 51,
+      "billingUnit": "one-time",
+      "credits": 600000,
+      "fiveHourCap": "None"
+    },
+    {
+      "code": "starter",
+      "category": "personal_plan",
+      "name": "Starter Plan",
+      "priceUsd": 11,
+      "billingUnit": "month",
+      "credits": 120000,
+      "fiveHourCap": "Zero (0s)"
+    },
+    {
+      "code": "deepseek_coding",
+      "category": "personal_plan",
+      "name": "DeepSeek Coding Plan",
+      "priceUsd": 19,
+      "billingUnit": "month",
+      "credits": 220000,
+      "fiveHourCap": "Zero (0s)"
+    },
+    {
+      "code": "standard",
+      "category": "personal_plan",
+      "name": "Standard Plan",
+      "priceUsd": 31,
+      "billingUnit": "month",
+      "credits": 360000,
+      "fiveHourCap": "Zero (0s)"
+    },
+    {
+      "code": "max_10x",
+      "category": "personal_plan",
+      "name": "Max 10x Plan",
+      "priceUsd": 117,
+      "billingUnit": "month",
+      "credits": 1400000,
+      "fiveHourCap": "Zero (0s)"
+    },
+    {
+      "code": "max_20x",
+      "category": "personal_plan",
+      "name": "Max 20x Plan",
+      "priceUsd": 231,
+      "billingUnit": "month",
+      "credits": 2800000,
+      "fiveHourCap": "Zero (0s)"
+    },
+    {
+      "code": "team_standard",
+      "category": "team_plan",
+      "name": "Team Standard",
+      "priceUsd": 51,
+      "billingUnit": "seat/month",
+      "credits": 600000,
+      "fiveHourCap": "Zero (0s)"
+    },
+    {
+      "code": "team_premium",
+      "category": "team_plan",
+      "name": "Team Premium",
+      "priceUsd": 170,
+      "billingUnit": "seat/month",
+      "credits": 2000000,
+      "fiveHourCap": "Zero (0s)"
+    }
+  ],
+  "models": [
+    {
+      "id": "deepseek-v4.1-flash",
+      "vendor": "DeepSeek",
+      "tier": "fast",
+      "coding_recommended": true,
+      "free_trial": true,
+      "official_usd_per_1m": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.015
+      },
+      "zichuan_credit_multiplier": 1,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 0.087,
+        "output": 0.35,
+        "cache_read": 0.0087
+      },
+      "vs_official": "Save 41.7%",
+      "best_for": "Subagent loops, grep/test runners, fast edits"
+    },
+    {
+      "id": "ernie-5.1",
+      "vendor": "Baidu ERNIE",
+      "tier": "flagship",
+      "coding_recommended": false,
+      "free_trial": false,
+      "official_usd_per_1m": {
+        "input": 0.62,
+        "output": 2.77,
+        "cache_read": 0
+      },
+      "zichuan_credit_multiplier": 1,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 0.36,
+        "output": 1.61,
+        "cache_read": 0
+      },
+      "vs_official": "Save 41.7%",
+      "best_for": "General coding, Chinese/English text synthesis"
+    },
+    {
+      "id": "glm-5.3",
+      "vendor": "Zhipu GLM",
+      "tier": "coding",
+      "coding_recommended": true,
+      "free_trial": false,
+      "official_usd_per_1m": {
+        "input": 1.25,
+        "output": 4.3,
+        "cache_read": 0.31
+      },
+      "zichuan_credit_multiplier": 1.1,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 0.8,
+        "output": 2.76,
+        "cache_read": 0.199
+      },
+      "vs_official": "Save 35.9%",
+      "best_for": "Strict JSON & high-value tool calling"
+    },
+    {
+      "id": "glm-5.3-flash",
+      "vendor": "Zhipu GLM",
+      "tier": "fast",
+      "coding_recommended": false,
+      "free_trial": true,
+      "official_usd_per_1m": {
+        "input": 0.125,
+        "output": 0.43,
+        "cache_read": 0.036
+      },
+      "zichuan_credit_multiplier": 1.1,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 0.08,
+        "output": 0.276,
+        "cache_read": 0.023
+      },
+      "vs_official": "Save 35.9%",
+      "best_for": "Commit messages, lightweight triage & chat"
+    },
+    {
+      "id": "minimax-m3",
+      "vendor": "MiniMax",
+      "tier": "fast",
+      "coding_recommended": true,
+      "free_trial": true,
+      "official_usd_per_1m": {
+        "input": 0.65,
+        "output": 2.6,
+        "cache_read": 0.13
+      },
+      "zichuan_credit_multiplier": 1.15,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 0.44,
+        "output": 1.74,
+        "cache_read": 0.087
+      },
+      "vs_official": "Save 33.0%",
+      "best_for": "Fast code generation & batch scripts"
+    },
+    {
+      "id": "qwen4-max",
+      "vendor": "Alibaba Qwen",
+      "tier": "flagship",
+      "coding_recommended": true,
+      "free_trial": false,
+      "official_usd_per_1m": {
+        "input": 1.55,
+        "output": 4.65,
+        "cache_read": 0.08
+      },
+      "zichuan_credit_multiplier": 1.25,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 1.13,
+        "output": 3.39,
+        "cache_read": 0.058
+      },
+      "vs_official": "Save 27.2%",
+      "best_for": "Large multi-file refactors & cheap cached context"
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "vendor": "DeepSeek",
+      "tier": "flagship",
+      "coding_recommended": true,
+      "free_trial": false,
+      "official_usd_per_1m": {
+        "input": 1.85,
+        "output": 3.7,
+        "cache_read": 0.16
+      },
+      "zichuan_credit_multiplier": 1.35,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 1.45,
+        "output": 2.91,
+        "cache_read": 0.126
+      },
+      "vs_official": "Save 21.4%",
+      "best_for": "Complex bug root-cause, algorithms & planning"
+    },
+    {
+      "id": "qwen3.8-max",
+      "vendor": "Alibaba Qwen",
+      "tier": "flagship",
+      "coding_recommended": false,
+      "free_trial": false,
+      "official_usd_per_1m": {
+        "input": 1.85,
+        "output": 5.55,
+        "cache_read": 0.16
+      },
+      "zichuan_credit_multiplier": 1.4,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 1.51,
+        "output": 4.52,
+        "cache_read": 0.131
+      },
+      "vs_official": "Save 18.4%",
+      "best_for": "Full-stack code & reasoning backup"
+    },
+    {
+      "id": "qwen3.8-flash",
+      "vendor": "Alibaba Qwen",
+      "tier": "fast",
+      "coding_recommended": false,
+      "free_trial": true,
+      "official_usd_per_1m": {
+        "input": 0.125,
+        "output": 0.42,
+        "cache_read": 0.016
+      },
+      "zichuan_credit_multiplier": 1.4,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 0.102,
+        "output": 0.343,
+        "cache_read": 0.013
+      },
+      "vs_official": "Save 18.4%",
+      "best_for": "High-concurrency extraction & classification"
+    },
+    {
+      "id": "hunyuan-4",
+      "vendor": "Tencent Hunyuan",
+      "tier": "flagship",
+      "coding_recommended": false,
+      "free_trial": false,
+      "official_usd_per_1m": {
+        "input": 0.92,
+        "output": 2.77,
+        "cache_read": 0.05
+      },
+      "zichuan_credit_multiplier": 1.55,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 0.83,
+        "output": 2.5,
+        "cache_read": 0.045
+      },
+      "vs_official": "Save 9.7%",
+      "best_for": "Cost-balanced coding & documentation"
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "vendor": "Moonshot Kimi",
+      "tier": "flagship",
+      "coding_recommended": true,
+      "free_trial": false,
+      "official_usd_per_1m": {
+        "input": 2,
+        "output": 10.5,
+        "cache_read": 0.2
+      },
+      "zichuan_credit_multiplier": 1.65,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 1.92,
+        "output": 10.09,
+        "cache_read": 0.192
+      },
+      "vs_official": "Save 3.9%",
+      "best_for": "256K long-context monorepo comprehension"
+    },
+    {
+      "id": "glm-5.4",
+      "vendor": "Zhipu GLM",
+      "tier": "flagship",
+      "coding_recommended": true,
+      "free_trial": false,
+      "official_usd_per_1m": {
+        "input": 1.25,
+        "output": 4.3,
+        "cache_read": 0.31
+      },
+      "zichuan_credit_multiplier": 1.7,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 1.24,
+        "output": 4.26,
+        "cache_read": 0.307
+      },
+      "vs_official": "Save 1.0%",
+      "best_for": "Latest Zhipu multi-tool autonomous workflows"
+    },
+    {
+      "id": "kimi-k2.7-code",
+      "vendor": "Moonshot Kimi",
+      "tier": "coding",
+      "coding_recommended": true,
+      "free_trial": false,
+      "official_usd_per_1m": {
+        "input": 1,
+        "output": 4.15,
+        "cache_read": 0.25
+      },
+      "zichuan_credit_multiplier": 1.8,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 1.05,
+        "output": 4.35,
+        "cache_read": 0.262
+      },
+      "vs_official": "Unified 1-Key (+4.9%)",
+      "best_for": "Coding convenience access without extra vendor account"
+    },
+    {
+      "id": "doubao-seed-2.1-pro",
+      "vendor": "ByteDance Doubao",
+      "tier": "flagship",
+      "coding_recommended": false,
+      "free_trial": false,
+      "official_usd_per_1m": {
+        "input": 0.92,
+        "output": 4.62,
+        "cache_read": 0.18
+      },
+      "zichuan_credit_multiplier": 2.4,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 1.29,
+        "output": 6.46,
+        "cache_read": 0.252
+      },
+      "vs_official": "Unified 1-Key (+39.8%)",
+      "best_for": "Single-key access to ByteDance Seed flagship"
+    },
+    {
+      "id": "doubao-seed-2.1-turbo",
+      "vendor": "ByteDance Doubao",
+      "tier": "fast",
+      "coding_recommended": false,
+      "free_trial": false,
+      "official_usd_per_1m": {
+        "input": 0.46,
+        "output": 2.31,
+        "cache_read": 0.095
+      },
+      "zichuan_credit_multiplier": 2.4,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 0.64,
+        "output": 3.23,
+        "cache_read": 0.133
+      },
+      "vs_official": "Unified 1-Key (+39.8%)",
+      "best_for": "Fast ByteDance Seed access on one key"
+    },
+    {
+      "id": "minimax-m4",
+      "vendor": "MiniMax",
+      "tier": "flagship",
+      "coding_recommended": false,
+      "free_trial": false,
+      "official_usd_per_1m": {
+        "input": 0.77,
+        "output": 3.08,
+        "cache_read": 0.05
+      },
+      "zichuan_credit_multiplier": 2.4,
+      "zichuan_standard_effective_usd_per_1m": {
+        "input": 1.08,
+        "output": 4.31,
+        "cache_read": 0.07
+      },
+      "vs_official": "Unified 1-Key (+39.8%)",
+      "best_for": "Single-key access to MiniMax M4"
+    }
+  ]
+}

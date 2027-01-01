@@ -1,0 +1,58 @@
+{
+  "name": "chinese-llm-coding-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT MCP server for 16 Chinese LLMs (DeepSeek V4, Qwen4 Max, Kimi K3.1, GLM-5.4): coding-agent cost calculator, Prompt Cache math, tool config generator, and live TTFT benchmarker.",
+  "type": "module",
+  "license": "MIT",
+  "mcpName": "io.github.liubinwork-ux/chinese-llm-coding-mcp",
+  "bin": {
+    "chinese-llm-coding-mcp": "./bin/server.mjs"
+  },
+  "main": "./src/tools.mjs",
+  "exports": {
+    ".": "./src/tools.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "data/",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "glama.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node ./bin/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {},
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "deepseek",
+    "qwen",
+    "glm",
+    "kimi",
+    "minimax",
+    "claude-code",
+    "cursor",
+    "cline",
+    "codex-cli",
+    "opencode",
+    "oh-my-pi",
+    "llm-cost"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liubinwork-ux/chinese-llm-coding-mcp.git"
+  },
+  "homepage": "https://docs.useleadbrief.com/en/calculator?utm_source=github&utm_medium=mcp_homepage&utm_campaign=mcp_launch",
+  "bugs": {
+    "url": "https://github.com/liubinwork-ux/chinese-llm-coding-mcp/issues"
+  },
+  "author": "Zichuan AI (useleadbrief.com)"
+}
