@@ -36,28 +36,28 @@ A **zero-dependency MIT Model Context Protocol (MCP) server** (Node.js 18+) that
 
 ## Installation
 
-### 1. Run directly from GitHub (`node`)
+### 1. Zero-install via `npx` (Recommended)
+
+Run directly with Node.js 18+ (zero runtime dependencies):
 
 ```bash
-git clone https://github.com/liubinwork-ux/chinese-llm-coding-mcp.git
-cd chinese-llm-coding-mcp
-node bin/server.mjs
+npx -y chinese-llm-coding-mcp
 ```
 
 ### 2. Claude Code (`claude mcp add`)
 
 ```bash
-claude mcp add chinese-llm-coding -- node /path/to/chinese-llm-coding-mcp/bin/server.mjs
+claude mcp add chinese-llm-coding -- npx -y chinese-llm-coding-mcp
 ```
 
-### 3. Cursor / Cline / Claude Desktop (`mcp.json`)
+### 3. Cursor / Grok Build, Cline & Claude Desktop (`mcp.json`)
 
 ```json
 {
   "mcpServers": {
     "chinese-llm-coding": {
-      "command": "node",
-      "args": ["/path/to/chinese-llm-coding-mcp/bin/server.mjs"],
+      "command": "npx",
+      "args": ["-y", "chinese-llm-coding-mcp"],
       "env": {
         "ZICHUAN_API_KEY": "zc-vk-optional-for-bench"
       }
@@ -70,13 +70,31 @@ claude mcp add chinese-llm-coding -- node /path/to/chinese-llm-coding-mcp/bin/se
 
 ```toml
 [mcp_servers.chinese-llm-coding]
-command = "node"
-args = ["/path/to/chinese-llm-coding-mcp/bin/server.mjs"]
+command = "npx"
+args = ["-y", "chinese-llm-coding-mcp"]
 ```
 
-### 5. Docker
+### 5. OpenCode & Oh My Pi (`omp`)
+
+```json
+{
+  "mcp": {
+    "chinese-llm-coding": {
+      "type": "local",
+      "command": ["npx", "-y", "chinese-llm-coding-mcp"]
+    }
+  }
+}
+```
+
+### 6. Run from GitHub or Docker
 
 ```bash
+git clone https://github.com/liubinwork-ux/chinese-llm-coding-mcp.git
+cd chinese-llm-coding-mcp
+node bin/server.mjs
+
+# Or Docker
 docker build -t chinese-llm-coding-mcp .
 docker run -i --rm chinese-llm-coding-mcp
 ```
