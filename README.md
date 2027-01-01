@@ -19,6 +19,7 @@ A **zero-dependency MIT Model Context Protocol (MCP) server** (Node.js 18+) that
 - **`$19/mo` DeepSeek Coding Plan (Zero 5h Lockout, Flat 24/7)**: [View Plans →](https://www.useleadbrief.com/wallet?plan=deepseek_coding&lang=en&utm_source=github&utm_medium=repo_chinese_llm_coding_mcp&utm_campaign=mcp_launch)
 - **Interactive Cost Calculator & 79 Setup Guides**: [docs.useleadbrief.com/en/calculator](https://docs.useleadbrief.com/en/calculator?utm_source=github&utm_medium=repo_chinese_llm_coding_mcp&utm_campaign=mcp_launch)
 - **Companion CLI & Agent Skill**: [`liubinwork-ux/chinese-llm-coding-kit`](https://github.com/liubinwork-ux/chinese-llm-coding-kit)
+- **npm Package (`v1.0.0` Live)**: [`chinese-llm-coding-mcp`](https://www.npmjs.com/package/chinese-llm-coding-mcp) (`npx -y chinese-llm-coding-mcp`)
 
 ---
 
