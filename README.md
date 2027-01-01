@@ -115,6 +115,8 @@ docker run -i --rm chinese-llm-coding-mcp
 Browse tools, check quality score, and test online using [MCP Inspector](https://glama.ai/mcp/inspector) on our [Glama MCP server listing](https://glama.ai/mcp/servers/liubinwork-ux/chinese-llm-coding-mcp).
 
 [![chinese-llm-coding-mcp MCP server](https://glama.ai/mcp/servers/liubinwork-ux/chinese-llm-coding-mcp/badge)](https://glama.ai/mcp/servers/liubinwork-ux/chinese-llm-coding-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-liubinwork-ux-chinese-llm-coding-mcp-d459a947/badge.svg)](https://www.tensorblock.co/mcp/servers/github-liubinwork-ux-chinese-llm-coding-mcp-d459a947)
+
 
 ## Honest Boundaries
 
