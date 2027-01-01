@@ -6,7 +6,7 @@
   "license": "MIT",
   "mcpName": "io.github.liubinwork-ux/chinese-llm-coding-mcp",
   "bin": {
-    "chinese-llm-coding-mcp": "./bin/server.mjs"
+    "chinese-llm-coding-mcp": "bin/server.mjs"
   },
   "main": "./src/tools.mjs",
   "exports": {
