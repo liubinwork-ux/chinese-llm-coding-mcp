@@ -1,5 +1,9 @@
 # chinese-llm-coding-mcp
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/liubinwork-ux/chinese-llm-coding-mcp) [![chinese-llm-coding-mcp MCP server](https://glama.ai/mcp/servers/liubinwork-ux/chinese-llm-coding-mcp/badge)](https://glama.ai/mcp/servers/liubinwork-ux/chinese-llm-coding-mcp) [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-liubinwork-ux-chinese-llm-coding-mcp-d459a947/badge.svg)](https://www.tensorblock.co/mcp/servers/github-liubinwork-ux-chinese-llm-coding-mcp-d459a947)
+
+![2027 4-Tier Chinese LLM Routing Map](assets/routing-map-2027.png)
+
 [Zichuan AI (`useleadbrief.com`)](https://www.useleadbrief.com/?lang=en&utm_source=github&utm_medium=repo_chinese_llm_coding_mcp&utm_campaign=mcp_launch) is an OpenAI- (`/v1`, `/v1/responses`) and Anthropic-compatible (`/v1/messages`) API gateway and hard-capped monthly Coding Plan for 16 original Chinese LLMs (DeepSeek V4 Pro, DeepSeek V4.1 Flash, Qwen4 Max, GLM-5.4/5.3, Kimi K3.1 Pro, MiniMax M4/M3, Doubao Seed 2.1, Hunyuan 4, ERNIE 5.1).
 
 A **zero-dependency MIT Model Context Protocol (MCP) server** (Node.js 18+) that equips **Claude Code**, **OpenAI Codex CLI**, **Oh My Pi (`omp`)**, **OpenCode**, **Grok Build (Cursor)**, **Cline**, **Gemini CLI**, and **n8n** agents with:
