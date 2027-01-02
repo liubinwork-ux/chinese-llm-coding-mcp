@@ -1,0 +1,14 @@
+{
+  "name": "chinese-llm-coding-mcp",
+  "displayName": "Chinese LLM Coding MCP",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT stdio MCP server with 5 tools for 16 Chinese frontier LLMs (DeepSeek V4, Qwen4 Max, GLM-5.4, Kimi K3.1): pricing catalog, Prompt Cache cost calculator, 7-tool config generator, live TTFT benchmarker, and status check.",
+  "author": {
+    "name": "Zichuan AI",
+    "url": "https://www.useleadbrief.com/?lang=en"
+  },
+  "homepage": "https://docs.useleadbrief.com/en/integrations/mcp-server-chinese-llms",
+  "repository": "https://github.com/liubinwork-ux/chinese-llm-coding-mcp",
+  "license": "MIT",
+  "mcpServers": "./mcp.json"
+}
